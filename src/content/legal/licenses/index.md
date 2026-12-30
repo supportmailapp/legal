@@ -82,7 +82,7 @@ title: Licenses
 - [randomstring](https://www.npmjs.com/package/randomstring)
 - [dotenv](https://www.npmjs.com/package/dotenv)
 - [sharp](https://sharp.pixelplumbing.com)
-- [canvas](https://www.npmjs.com/package/canvas)
+- [@2toad/profanity](https://www.npmjs.com/package/@2toad/profanity)
 - [schema-dts](https://www.npmjs.com/package/schema-dts)
 - [topgg-api-types](https://www.npmjs.com/package/topgg-api-types)
 - [slugify](https://www.npmjs.com/package/slugify)
@@ -92,14 +92,13 @@ title: Licenses
 - [vite-plugin-devtools-json](https://www.npmjs.com/package/vite-plugin-devtools-json)
 
 - [Fontsource](https://fontsource.org) - `@fontsource-variable/archivo`, `@fontsource-variable/atkinson-hyperlegible-mono`, `@fontsource-variable/atkinson-hyperlegible-next`, `@fontsource-variable/big-shoulders`, `@fontsource-variable/bricolage-grotesque`, `@fontsource-variable/geist`, `@fontsource-variable/geist-mono`, `@fontsource-variable/inter`, `@fontsource-variable/onest`, `@fontsource-variable/raleway`, `@fontsource/architects-daughter`, `@fontsource/ibm-plex-mono`
-- [Geist](https://vercel.com/font) - `geist`
 
 - [Prettier with plugins](https://prettier.io) - `prettier`, `prettier-plugin-svelte`, `prettier-plugin-tailwindcss`, `prettier-plugin-astro`
 - [husky](https://typicode.github.io/husky/)
 
 - [DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped) - `@types/node`, `@types/bun`, `@types/jsonwebtoken`, `@types/randomstring`, `@types/sanitize-html`, `@types/uuid`
 
-- [Wrangler (Cloudflare)](https://developers.cloudflare.com/workers/wrangler/) - `wrangler`
+- [Wrangler and cf CLI (Cloudflare)](https://developers.cloudflare.com/workers/wrangler/) - `wrangler`, `cf`
 
 ## Go
 
